@@ -1,0 +1,16 @@
+{
+  "id": "progress-spb",
+  "name": "Progress SPB",
+  "vendor": "Keenetic",
+  "platform": "NetCraze / NDMS",
+  "model": "KN-1011",
+  "firmware": "5.1.6",
+  "management": {
+    "transport": "ndmc",
+    "endpoint": null,
+    "credentialsSecretRef": "PROGRESS_ROUTER_CREDENTIALS"
+  },
+  "notes": [
+    "Management endpoint and credentials are intentionally not stored in Git."
+  ]
+}
