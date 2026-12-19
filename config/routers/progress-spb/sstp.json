@@ -25,6 +25,21 @@
       {
         "username": "mle",
         "passwordSecretRef": "PROGRESS_SSTP_MLE_PASSWORD"
+      },
+      {
+        "username": "tpa",
+        "role": "admin",
+        "passwordSecretRef": "PROGRESS_SSTP_TPA_PASSWORD"
+      },
+      {
+        "username": "fva",
+        "role": "admin",
+        "passwordSecretRef": "PROGRESS_SSTP_FVA_PASSWORD"
+      },
+      {
+        "username": "tad",
+        "role": "admin",
+        "passwordSecretRef": "PROGRESS_SSTP_TAD_PASSWORD"
       }
     ],
     "passwordsStoredInGit": false
