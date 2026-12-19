@@ -1,0 +1,10 @@
+{
+  "organization": "progress",
+  "displayName": "Progress",
+  "branch": "progress",
+  "routerIds": ["progress-spb"],
+  "services": {
+    "sstp": true,
+    "rdp": true
+  }
+}
