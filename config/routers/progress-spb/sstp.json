@@ -1,0 +1,51 @@
+{
+  "service": "sstp",
+  "enabled": true,
+  "organization": "progress",
+  "routerId": "progress-spb",
+  "server": {
+    "hostname": "progress-spb.netcraze.pro",
+    "port": 443,
+    "transport": "TCP",
+    "tls": true,
+    "portSource": "SSTP default; verify against live router configuration"
+  },
+  "authentication": {
+    "type": "local-ndms",
+    "accountSource": "router-local-users",
+    "users": [
+      {
+        "username": "gmv",
+        "passwordSecretRef": "PROGRESS_SSTP_GMV_PASSWORD"
+      },
+      {
+        "username": "slv",
+        "passwordSecretRef": "PROGRESS_SSTP_SLV_PASSWORD"
+      },
+      {
+        "username": "mle",
+        "passwordSecretRef": "PROGRESS_SSTP_MLE_PASSWORD"
+      }
+    ],
+    "passwordsStoredInGit": false
+  },
+  "clientProfile": {
+    "name": "ITTPS-PROGRESS",
+    "windowsProtocol": "SSTP",
+    "powershell": 7
+  },
+  "network": {
+    "rdpTarget": "192.168.1.143",
+    "rdpPort": 3389,
+    "route": "192.168.1.0/24"
+  },
+  "management": {
+    "commandInterface": "ndmc",
+    "writeOperationsRequireApproval": true
+  },
+  "verification": {
+    "serverHostnameConfirmedByLiveCheck": false,
+    "routerConfigurationExported": false,
+    "ndmcCommandsValidated": false
+  }
+}
