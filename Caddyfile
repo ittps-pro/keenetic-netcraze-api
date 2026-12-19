@@ -1,0 +1,6 @@
+{
+  admin 0.0.0.0:2019
+}
+:80 {
+  respond "Keenetic NetCraze reverse proxy is ready" 200
+}
